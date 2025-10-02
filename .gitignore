@@ -9,7 +9,12 @@ axbench/concept16k_v2/prod_2b_l20_gemma_65k/
 axbench/concept16k_v2/prod_8b_l20_llama_131k/
 axbench/concept16k_v2/prod_9b_l20_gemma_131k/
 old_*.ipynb
+axbench/concept10/
+axbench/concept10_reverseselfie/
+axbench/concept10_reverseselfie_l10/
+axbench/concept10_reverseselfie_l10_bias/
 axbench/concept10_v2/
+axbench/concept20_subset/
 axbench/paper_results/
 axbench/test_pls_results/
 tmp_save/

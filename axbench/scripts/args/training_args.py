@@ -80,6 +80,13 @@ class ModelParams:
     hypernet_name_or_path: Optional[str] = None
     hypernet_initialize_from_pretrained: Optional[bool] = True
     num_hidden_layers: Optional[int] = None
+    # ReverseSelfIE specific parameters
+    selfie_scale: Optional[float] = 3.8
+    selfie_num_steps: Optional[int] = 500
+    selfie_learning_rate: Optional[float] = 0.01
+    selfie_constrain_unit_norm: Optional[bool] = True
+    selfie_use_bias: Optional[bool] = False
+    selfie_bias_path: Optional[str] = None
 
 class TrainingArgs:
     def __init__(
@@ -126,7 +133,10 @@ class TrainingArgs:
             'train_on_negative', 'use_synergy', 'bow_penalty', 'bow_C', 'loss_type', 'beta', 'gemma', 
             'reference_free', 'label_smoothing', 'steering_factors', 'negative_only', 'simpo_scaler', 
             'intervention_positions_dropout', 'dropout', 'preference_pairs', 'steering_prompt_type',
-            'hypernet_name_or_path', 'hypernet_initialize_from_pretrained', "num_hidden_layers"
+            'hypernet_name_or_path', 'hypernet_initialize_from_pretrained', "num_hidden_layers",
+            # ReverseSelfIE specific parameters
+            'selfie_scale', 'selfie_num_steps', 'selfie_learning_rate', 
+            'selfie_constrain_unit_norm', 'selfie_use_bias', 'selfie_bias_path'
         ]
         all_params = global_params + hierarchical_params
 

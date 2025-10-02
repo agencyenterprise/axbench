@@ -659,7 +659,8 @@ def infer_latent(args, rank, world_size, device, logger, training_args, generate
                 current_df = cache_df[(concept_id, dataset_category)]
 
             results = benchmark_model.predict_latent(
-                current_df, batch_size=args.latent_batch_size, prefix_length=prefix_length
+                current_df, batch_size=args.latent_batch_size, prefix_length=prefix_length,
+                concept=metadata[concept_id]["concept"]
             )
             # Store the results in current_df
             for k, v in results.items():
